@@ -12,7 +12,7 @@ $ pip install ipykernel
 $ pip install mecab-python-windows
 ```
 
-<img src="README_IMAGE/mecab0.png">  
+<img src="../README_IMAGE/mecab0.png">  
 
 <img src="README_IMAGE/mecab1.png">  
 
